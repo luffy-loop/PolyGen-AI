@@ -1,0 +1,13 @@
+- [x] Inspect workspace and preserve Git state
+- [x] Install npm dependencies and Python virtual environment
+- [x] Implement nine routes and responsive theme
+- [x] Implement provider registry and generation adapters
+- [x] Add summary validation, comparison, routing and workflow persistence
+- [x] Add history, analytics, settings and documentation
+- [x] Six backend tests, TypeScript, lint, production build and proxy health
+- [x] Check all configured connections and real zero-price text generation
+- [ ] Paid media and complete workflow validation need explicit approval
+- [ ] Resolve account credit and key permission restrictions
+- [ ] Desktop and mobile visual checks blocked by browser host
+- [ ] Complete provider branding, shadcn components and discovery coverage
+- [ ] Improve per-model progress, job recovery and aggregate cost accounting

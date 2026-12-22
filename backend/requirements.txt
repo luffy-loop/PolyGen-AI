@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+litellm
+httpx
+python-dotenv
+python-multipart
+pytest
+imageio-ffmpeg
+filetype
